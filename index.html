@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Inventaris SMPN 4 Fakfak</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📦 Sistem Inventaris</h1>
+            <h2>SMP Negeri 4 Fakfak</h2>
+            <p class="tagline">Manajemen Inventaris Digital Terintegrasi</p>
+        </header>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="#sheets">Lihat Data</a></li>
+                <li><a href="#info">Informasi</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="intro" id="info">
+                <h3>Tentang Sistem Ini</h3>
+                <p>Sistem inventaris digital kami menyediakan data lengkap dan real-time tentang semua aset sekolah.</p>
+                <p>Data disinkronkan langsung dari Google Sheets untuk kemudahan update dan akses bersama.</p>
+            </section>
+
+            <!-- Google Sheets Embed Area -->
+            <section class="sheets-container" id="sheets">
+                <h3>📊 Data Inventaris</h3>
+                <div class="sheet-wrapper">
+                    <iframe 
+                        src="https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/edit?usp=sharing" 
+                        width="100%" 
+                        height="600"
+                        frameborder="0"
+                        loading="lazy"
+                        title="Google Sheets Inventaris">
+                    </iframe>
+                </div>
+                <p class="note">⚠️ Ganti <code>YOUR_SHEET_ID</code> dengan ID Google Sheets Anda</p>
+            </section>
+
+            <!-- Stats Section -->
+            <section class="stats">
+                <div class="stat-card">
+                    <h4>Total Barang</h4>
+                    <p class="stat-number">-</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Kategori</h4>
+                    <p class="stat-number">-</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Update Terakhir</h4>
+                    <p class="stat-time">-</p>
+                </div>
+            </section>
+        </main>
+
+        <footer id="contact">
+            <h3>Kontak & Informasi</h3>
+            <p>SMP Negeri 4 Fakfak</p>
+            <p>Email: <a href="mailto:info@smpnegeri4fakfak.sch.id">info@smpnegeri4fakfak.sch.id</a></p>
+            <hr>
+            <p>&copy; 2026 SMP Negeri 4 Fakfak | Sistem Inventaris Digital</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
